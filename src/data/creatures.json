@@ -1,0 +1,14 @@
+[
+  { "id": 1,  "name": "Sproutle",   "types": ["grass"],            "hp": 45, "attack": 49, "speed": 45,  "evolvesTo": [2] },
+  { "id": 2,  "name": "Verdantis",  "types": ["grass"],            "hp": 60, "attack": 62, "speed": 60,  "evolvesTo": [3] },
+  { "id": 3,  "name": "Floravore",  "types": ["grass"],            "hp": 80, "attack": 82, "speed": 80,  "evolvesTo": [] },
+  { "id": 4,  "name": "Cindrel",    "types": ["fire"],             "hp": 39, "attack": 52, "speed": 65,  "evolvesTo": [5] },
+  { "id": 5,  "name": "Blazewing",  "types": ["fire"],             "hp": 58, "attack": 64, "speed": 80,  "evolvesTo": [6] },
+  { "id": 6,  "name": "Infernox",   "types": ["fire"],             "hp": 78, "attack": 84, "speed": 100, "evolvesTo": [] },
+  { "id": 7,  "name": "Puddlet",    "types": ["water"],            "hp": 44, "attack": 48, "speed": 43,  "evolvesTo": [8] },
+  { "id": 8,  "name": "Tidalon",    "types": ["water"],            "hp": 59, "attack": 63, "speed": 58,  "evolvesTo": [9] },
+  { "id": 9,  "name": "Torrentis",  "types": ["water"],            "hp": 79, "attack": 83, "speed": 78,  "evolvesTo": [] },
+  { "id": 10, "name": "Zaplet",     "types": ["electric"],         "hp": 35, "attack": 55, "speed": 90,  "evolvesTo": [11] },
+  { "id": 11, "name": "Voltrix",    "types": ["electric"],         "hp": 60, "attack": 90, "speed": 110, "evolvesTo": [] },
+  { "id": 12, "name": "Mosspup",    "types": ["grass", "water"],   "hp": 50, "attack": 50, "speed": 50,  "evolvesTo": [] }
+]
