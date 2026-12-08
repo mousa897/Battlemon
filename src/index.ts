@@ -1,1 +1,1 @@
-console.log("pokeforge is ready");
+console.log("battlemon is ready");

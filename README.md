@@ -1,4 +1,4 @@
-# PokeForge
+# Battlemon
 
 A creature battle and team builder, built from scratch in TypeScript.
 Every data structure and algorithm is implemented by hand while following the
